@@ -860,10 +860,11 @@ p {
 
 .calc-card strong {
   display: block;
-  margin-bottom: 32px;
+  margin-bottom: 24px;
   color: #fff;
-  font-size: clamp(42px, 6vw, 74px);
-  line-height: 1;
+  font-size: 28px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
 }
 
 .calc-row {
